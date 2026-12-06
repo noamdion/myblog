@@ -3,6 +3,7 @@ title: "My Thoughts on Linguistics, Language, and Reality"
 date: 2026-12-05T20:04:28-05:00
 draft: false
 tags: ["Linguistics", "Language", "Thoughts"]
+image: "/myblog/images/linguistics-language-and-reality.jpg"
 ---
 
 ## Why Do Second-Language Learners Need to Study Linguistics?
